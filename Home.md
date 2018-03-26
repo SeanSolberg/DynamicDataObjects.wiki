@@ -1,4 +1,3 @@
 Welcome to the DynamicDataObjects wiki!
 
-The HomePage for this project is at [DataObjectSpec.org](DataObjectSpec.org)
-
+The HomePage for this project is at [DataObjectSpec.org](http://dataobjectspec.org)
